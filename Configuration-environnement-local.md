@@ -10,7 +10,7 @@ La configuration proposé fonctionne si vous avez un environnement de développe
 
 cinedata.sql  (**notifier l'équipe** lorsque une modification à été faite pour le réintégrer).
 
-### Fichiers à modifier: 
+## Fichiers à modifier: 
 
 application/config/config.php ligne 26:
 
