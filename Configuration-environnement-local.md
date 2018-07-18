@@ -1,5 +1,9 @@
 # Config collaboration
 
+## Disclaimer
+
+La configuration proposé fonctionne si vous avez un environnement de développement XAMP en **local** (fortement recommandée) et **fonctionnel**
+
 ## Fichiers de configurations:
 
 ### Fichier SQL à importer en local : 
