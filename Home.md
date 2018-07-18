@@ -1,6 +1,12 @@
 ###Config collaboration
 
-Fichier SQL de la base : cinedata.sql  -> **notifier l'équipe** lorsque une modification à été faite pour le réintégrer.
+Fichier SQL à importer en local : cinedata.sql  (**notifier l'équipe** lorsque une modification à été faite pour le réintégrer).
+
+Fichiers à modifier: application/config/config.php:
+
+```
+$config['base_url'] = '';
+```
 
 infos utiles 👍
 
