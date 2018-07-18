@@ -1,10 +1,12 @@
 # Config collaboration
 
-### Fichiers de configurations:
+## Fichiers de configurations:
 
-Fichier SQL à importer en local : cinedata.sql  (**notifier l'équipe** lorsque une modification à été faite pour le réintégrer).
+### Fichier SQL à importer en local : 
 
-Fichiers à modifier: 
+cinedata.sql  (**notifier l'équipe** lorsque une modification à été faite pour le réintégrer).
+
+### Fichiers à modifier: 
 
 application/config/config.php ligne 26:
 
@@ -19,7 +21,7 @@ application/config/database.php ligne 79 & 80
 	'password' => '[indiquez votre mot de passe utilisateur]',
 ```
 
-Infos utiles 👍
+### Infos utiles 👍
 
 Sites à consulter : cinando, CNC, cérésis, (create joy), imdb
 
