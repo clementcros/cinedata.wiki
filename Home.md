@@ -4,5 +4,6 @@ Dump SQL -> à la racine du projet : cinedata.sql  -> notifier l'équipe lorsque
 
 infos utiles 👍
 
-sites à aller voir : cinando, CNC, cérésis, (create joy)
+sites à aller voir : cinando, CNC, cérésis, (create joy), imdb
+
 tel client : 06 15 86 77 78 (evelyne) à contacter uniquement par SMS
